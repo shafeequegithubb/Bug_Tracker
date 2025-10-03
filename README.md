@@ -7,9 +7,8 @@ A Flutter app to track and manage software bugs efficiently using **Firebase** a
 ![License](https://img.shields.io/github/license/NizzCorp-Academy/Bug-Tracker)
 ![Status](https://img.shields.io/badge/status-active-brightgreen)
 
-📎 Website:  https://nizzcorp-academy.github.io/Quickfix
+📎 Website:  https://shafeequegithubb.github.io/Bug_web/
 
-🌐 GitHub Repo: https://github.com/NizzCorp-Academy/Quickfix
 
 ---
 
